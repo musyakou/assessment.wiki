@@ -9,5 +9,4 @@ Chrome でしか動作しません。
 - マークダウンで検索
 
 
-改行はスペース2つ  
-[グーグル](https://google.com)
+改行はスペース2つ  [グーグル](https://google.com)
