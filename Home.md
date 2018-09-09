@@ -8,5 +8,5 @@ Chrome でしか動作しません。
 - あほ
 - マークダウンで検索
 
-
-改行はスペース2つ  [グーグル](https://google.com)
+aiueo<br>kakikukeko</br>
+[グーグル](https://google.com)
